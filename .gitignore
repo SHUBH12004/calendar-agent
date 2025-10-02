@@ -1,0 +1,49 @@
+# Environments
+venv/
+.env
+.env.*
+
+# Python caches and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+*.egg
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs and data
+*.log
+logs/
+*.sqlite
+*.db
+agentswarm.db
+
+# Coverage/testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Build artifacts
+build/
+dist/
+*.whl
+
+# Node/npm (if any UI later)
+node_modules/
+
+# Large archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Misc
+all_python_code.txt
